@@ -67,7 +67,7 @@ export const projects = [
     href: 'https://www.figma.com/board/IOm6tmxO4sRrAvhNqUfXpy/Rockson-PMT---Documentation?node-id=0-1&t=uPfUUXgdc4LNMB5h-1',
     image: '/images/projects/Documentation -  Rockson PMT.jpg',
     bg: 'linear-gradient(160deg,#e8b23a 0%,#7a3b0c 100%)',
-  },
+  }
 ]
 
 // WORKS: images can be any size/ratio (square logos, posters, wide mockups).
