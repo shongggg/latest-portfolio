@@ -12,17 +12,6 @@ This portfolio is **vibe coded**. The design and content are mine, and the code 
 
 ---
 
-## Features
-
-- Dark, single-page layout with a sticky profile card and a pill-style navigation bar
-- Tab-style sections (Home, Projects, Works, Experiences, Tools) with smooth transitions and URL hash support, so back/forward and shared links work
-- Animated spiral background that rotates on its own and speeds up while scrolling
-- Typewriter job title, slot-machine stat counters, and a visit counter
-- Works gallery with stacked cards that open an image carousel
-- Footer reveal effect (the page slides up to uncover the footer)
-- Skill carousel and brand logo in the profile card, and a profile modal on mobile
-- Responsive layout, with the navigation moved to the bottom on mobile
-
 ## Tech stack
 
 - [Vite](https://vite.dev/) + [React](https://react.dev/)
