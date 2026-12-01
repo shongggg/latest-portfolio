@@ -10,7 +10,6 @@ Personal portfolio of **Therenz Jaromohom**, a Brand Identity & UI/UX Designer.
 
 This portfolio is **vibe coded**. The design and content are mine, and the code was generated through prompting an AI assistant (Claude), not hand-written by an experienced developer. It works, but it hasn't been through a professional code review, so expect rough edges.
 
----
 
 ## Tech stack
 
