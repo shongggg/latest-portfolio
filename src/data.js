@@ -43,11 +43,10 @@ export const projects = [
   {
     title: 'Rockson',
     meta: ['Project Management Tool', 'UI / UX Design'],
-    href: 'https://www.figma.com/design/oNKQzwXv5ElGUmBR6rZE2m/Student-Graduate-Tracker?node-id=1093-196&t=PJWlmr9Kx30hYVB0-1',
+    href: 'https://www.figma.com/design/nS9Xl0Zhv1auejSKrAYagG/Rockson---Project-Management-Tool?m=auto&t=7L5olgGHxs1MARWt-1',
     image: '/images/projects/rakson111.png',
     bg: 'linear-gradient(160deg,#d6231c 0%,#5b0a08 100%)',
   },
-  // --- placeholders: replace with your real projects ---
   {
     title: 'GoActive',
     meta: ['Fitness App', 'Mobile UI Design'],
@@ -65,7 +64,7 @@ export const projects = [
   {
     title: 'System Documentation - Rockson',
     meta: ['Guidelines', 'User & Admin Flows'],
-    href: 'https://www.figma.com/board/JTgo8tUU4yQCp4iJbMJqlI/Student-Graduate-Tracker-Documentation?node-id=2004-19&t=RWtqMcqcuvwQH07X-1',
+    href: 'https://www.figma.com/board/IOm6tmxO4sRrAvhNqUfXpy/Rockson-PMT---Documentation?node-id=0-1&t=uPfUUXgdc4LNMB5h-1',
     image: '/images/projects/Documentation -  Rockson PMT.jpg',
     bg: 'linear-gradient(160deg,#e8b23a 0%,#7a3b0c 100%)',
   },
