@@ -30,7 +30,7 @@ export const projects = [
   {
     title: 'Track.Build.Align',
     meta: ['Graduate Tracker', 'UI / UX Design'],
-    href: 'https://www.figma.com/design/oNKQzwXv5ElGUmBR6rZE2m/Student-Graduate-Tracker?node-id=1093-196&t=PJWlmr9Kx30hYVB0-1',
+    href: 'https://www.figma.com/design/2ifmaGGCjsFIiTOWgke6qK/Student-Graduate-Tracker?node-id=1116-604&t=0gx5QUBslGDbZIam-1',
     image: '/images/projects/TBA.png',
     bg: 'linear-gradient(160deg,#7b4be0 0%,#3a1d8a 100%)',
   },
@@ -43,28 +43,28 @@ export const projects = [
   {
     title: 'Rockson',
     meta: ['Project Management Tool', 'UI / UX Design'],
-    href: 'https://www.figma.com/design/nS9Xl0Zhv1auejSKrAYagG/Rockson---Project-Management-Tool?m=auto&t=7L5olgGHxs1MARWt-1',
+    href: 'https://www.figma.com/design/DesIGlIURIPhLXQtB1kTeX/Rockson---Project-Management-Tool?node-id=2-5&t=2TOw0g3hKQmcQkl5-1',
     image: '/images/projects/rakson111.png',
     bg: 'linear-gradient(160deg,#d6231c 0%,#5b0a08 100%)',
   },
   {
     title: 'GoActive',
     meta: ['Fitness App', 'Mobile UI Design'],
-    href: 'https://www.figma.com/design/Pjnrw7ssuSvCJwB5JWb5Bi/GoActive---Workout-Guide?m=auto&t=pkS0jDVIs9myLiHu-1',
+    href: 'https://www.figma.com/design/uEaVGqfXzIKCIZt0ZDozoK/GoActive---Workout-Guide?node-id=3263-101&t=gqugo8iL3EBhwMh2-1',
     image: '/images/projects/GoActive .png',
     bg: 'linear-gradient(160deg,#2f6fed 0%,#102a6b 100%)',
   },
   {
     title: 'RenShoe',
     meta: ['Mobile & Web', 'UI / UX Design'],
-    href: 'https://www.figma.com/design/NGt4QrUC6grW5WYqANTCLj/Ren-Shoe-Ecommerce?m=auto&t=RXDJQANI1GbtcmNa-1',
+    href: 'https://www.figma.com/design/J1Orwf7gw9mw4PaNhZlokJ/Ren-Shoe-Ecommerce?node-id=852-9709&t=PftMjchSpT7WdEpa-1',
     image: '/images/projects/Renshoe UI Banner.png',
     bg: 'linear-gradient(160deg,#16a38a 0%,#0a3d4a 100%)',
   },
   {
     title: 'System Documentation - Rockson',
     meta: ['Guidelines', 'User & Admin Flows'],
-    href: 'https://www.figma.com/board/IOm6tmxO4sRrAvhNqUfXpy/Rockson-PMT---Documentation?node-id=0-1&t=uPfUUXgdc4LNMB5h-1',
+    href: 'https://www.figma.com/board/TtQld5Hzn3Ny8Nj8dRYzyn/Rockson-PMT---Documentation?node-id=0-1&t=8vqIdKXOHhvP7xZl-1',
     image: '/images/projects/Documentation -  Rockson PMT.jpg',
     bg: 'linear-gradient(160deg,#e8b23a 0%,#7a3b0c 100%)',
   }
